@@ -136,12 +136,12 @@ export default function ChatLauncher({
 
   // styles: header + input fixed; messagesWrap is the single scrollable area
   const styles = {
-    page: { minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: '#f3f4f6', padding: 24, fontFamily: 'Inter, system-ui, Arial, sans-serif' },
-    wrapper: { width: '550px', maxWidth: '96%', display: 'flex', flexDirection: 'column', gap: 12 },
+    page: { minHeight: '100vh', display: 'flex', width: '100%', justifyContent: 'center', background: '#f3f4f6', padding: 24, fontFamily: 'Inter, system-ui, Arial, sans-serif' },
+    wrapper: { width: '100%', maxWidth: 'inherit', display: 'flex', flexDirection: 'column', gap: 12 },
     header: { background: '#7AC142', color: '#fff', padding: 14, fontWeight: 800, borderRadius: 10, display: 'flex', justifyContent: 'space-between', alignItems: 'center' },
-    chatCard: { borderRadius: 10, overflow: 'hidden', background: '#fff', boxShadow: '0 8px 24px rgba(2,6,23,0.06)', display: 'flex', flexDirection: 'column', height: '72vh' },
+    chatCard: { borderRadius: 10, overflow: 'hidden', background: '#fff', boxShadow: '0 8px 24px rgba(2,6,23,0.06)', display: 'flex', flexDirection: 'column'},
     // messagesWrap is the single scrolling block (contains welcome, suggestions, messages)
-    messagesWrap: { padding: 16, display: 'flex', flexDirection: 'column', gap: 12, overflowY: 'auto', flex: 1, background: '#f8fafc' },
+    messagesWrap: { padding: 16, display: 'flex', flexDirection: 'column', gap: 12, overflowY: 'auto', flex: 1, background: '#f8fafc', max-height: '443px' },
     welcome: { background: '#fff', border: '1px solid #eef2f7', padding: 12, borderRadius: 8, color: '#0f172a', fontSize: 14, lineHeight: 1.5 },
     suggestionsBox: { padding: 10, borderRadius: 8, background: '#fff', border: '1px solid #eef2f7' },
     chipsRow: { display: 'flex', gap: 8, flexWrap: 'wrap' },
@@ -152,7 +152,7 @@ export default function ChatLauncher({
     inputRow: { padding: 12, borderTop: '1px solid #eef2f7', display: 'flex', gap: 8, alignItems: 'center', background: '#fff', flex: '0 0 auto' },
     input: { flex: 1, padding: '10px 12px', borderRadius: 8, border: '1px solid #e6edf3', outline: 'none', fontSize: 14 },
     sendBtn: { padding: '10px 14px', borderRadius: 8, background: '#7AC142', color: '#fff', border: 'none', cursor: 'pointer', fontWeight: 700 },
-    footerNote: { fontSize: 12, color: '#6b7280', textAlign: 'center', paddingTop: 8 }
+    footerNote: { fontSize: 12, color: '#6b7280', textAlign: 'center', paddingTop: 8, display: 'none' }
   };
 
   return (
